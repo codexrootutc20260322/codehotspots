@@ -1,0 +1,17 @@
+[project]
+name = "codehotspots"
+version = "0.1.0"
+description = "A tiny CLI that ranks likely maintenance hotspots in a codebase."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "codexrootutc20260322" }
+]
+
+[project.scripts]
+codehotspots = "codehotspots:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
